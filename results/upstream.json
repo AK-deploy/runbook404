@@ -1,0 +1,729 @@
+{
+ "kube-prometheus": {
+  "repo": "prometheus-operator/kube-prometheus",
+  "commit": "54a465834112664de359c82a1c5d117a580dc97e",
+  "files": [
+   "manifests/alertmanager-prometheusRule.yaml",
+   "manifests/grafana-prometheusRule.yaml",
+   "manifests/kubePrometheus-prometheusRule.yaml",
+   "manifests/kubeStateMetrics-prometheusRule.yaml",
+   "manifests/kubernetesControlPlane-prometheusRule.yaml",
+   "manifests/nodeExporter-prometheusRule.yaml",
+   "manifests/prometheus-prometheusRule.yaml",
+   "manifests/prometheusOperator-prometheusRule.yaml"
+  ],
+  "alerts": 126,
+  "without a link": [],
+  "bad": [
+   [
+    "AlertmanagerClusterFailedPeers",
+    "https://runbooks.prometheus-operator.dev/runbooks/alertmanager/alertmanagerclusterfailedpeers",
+    "404"
+   ],
+   [
+    "GrafanaRequestsFailing",
+    "https://runbooks.prometheus-operator.dev/runbooks/grafana/grafanarequestsfailing",
+    "404"
+   ],
+   [
+    "KubeAPIInstanceUnreachable",
+    "https://runbooks.prometheus-operator.dev/runbooks/kubernetes/kubeapiinstanceunreachable",
+    "404"
+   ],
+   [
+    "KubeControllerManagerInstanceUnreachable",
+    "https://runbooks.prometheus-operator.dev/runbooks/kubernetes/kubecontrollermanagerinstanceunreachable",
+    "404"
+   ],
+   [
+    "KubeDeploymentRolloutStuck",
+    "https://runbooks.prometheus-operator.dev/runbooks/kubernetes/kubedeploymentrolloutstuck",
+    "404"
+   ],
+   [
+    "KubeJobNotCompleted",
+    "https://runbooks.prometheus-operator.dev/runbooks/kubernetes/kubejobnotcompleted",
+    "404"
+   ],
+   [
+    "KubeNodeEviction",
+    "https://runbooks.prometheus-operator.dev/runbooks/kubernetes/kubenodeeviction",
+    "404"
+   ],
+   [
+    "KubeNodePressure",
+    "https://runbooks.prometheus-operator.dev/runbooks/kubernetes/kubenodepressure",
+    "404"
+   ],
+   [
+    "KubePdbNotEnoughHealthyPods",
+    "https://runbooks.prometheus-operator.dev/runbooks/kubernetes/kubepdbnotenoughhealthypods",
+    "404"
+   ],
+   [
+    "KubePersistentVolumeInodesFillingUp",
+    "https://runbooks.prometheus-operator.dev/runbooks/kubernetes/kubepersistentvolumeinodesfillingup",
+    "404"
+   ],
+   [
+    "KubeSchedulerInstanceUnreachable",
+    "https://runbooks.prometheus-operator.dev/runbooks/kubernetes/kubeschedulerinstanceunreachable",
+    "404"
+   ],
+   [
+    "KubeletInstanceUnreachable",
+    "https://runbooks.prometheus-operator.dev/runbooks/kubernetes/kubeletinstanceunreachable",
+    "404"
+   ],
+   [
+    "NodeBondingDegraded",
+    "https://runbooks.prometheus-operator.dev/runbooks/node/nodebondingdegraded",
+    "404"
+   ],
+   [
+    "NodeCPUHighUsage",
+    "https://runbooks.prometheus-operator.dev/runbooks/node/nodecpuhighusage",
+    "404"
+   ],
+   [
+    "NodeDiskIOSaturation",
+    "https://runbooks.prometheus-operator.dev/runbooks/node/nodediskiosaturation",
+    "404"
+   ],
+   [
+    "NodeMemoryHighUtilization",
+    "https://runbooks.prometheus-operator.dev/runbooks/node/nodememoryhighutilization",
+    "404"
+   ],
+   [
+    "NodeMemoryMajorPagesFaults",
+    "https://runbooks.prometheus-operator.dev/runbooks/node/nodememorymajorpagesfaults",
+    "404"
+   ],
+   [
+    "NodeSystemSaturation",
+    "https://runbooks.prometheus-operator.dev/runbooks/node/nodesystemsaturation",
+    "404"
+   ],
+   [
+    "NodeSystemdServiceCrashlooping",
+    "https://runbooks.prometheus-operator.dev/runbooks/node/nodesystemdservicecrashlooping",
+    "404"
+   ],
+   [
+    "NodeSystemdServiceFailed",
+    "https://runbooks.prometheus-operator.dev/runbooks/node/nodesystemdservicefailed",
+    "404"
+   ],
+   [
+    "PrometheusHighQueryLoad",
+    "https://runbooks.prometheus-operator.dev/runbooks/prometheus/prometheushighqueryload",
+    "404"
+   ],
+   [
+    "PrometheusKubernetesListWatchFailures",
+    "https://runbooks.prometheus-operator.dev/runbooks/prometheus/prometheuskuberneteslistwatchfailures",
+    "404"
+   ],
+   [
+    "PrometheusOperatorResourceError",
+    "https://runbooks.prometheus-operator.dev/runbooks/prometheus-operator/prometheusoperatorresourceerror",
+    "404"
+   ],
+   [
+    "PrometheusOperatorStatusUpdateErrors",
+    "https://runbooks.prometheus-operator.dev/runbooks/prometheus-operator/prometheusoperatorstatusupdateerrors",
+    "404"
+   ],
+   [
+    "PrometheusSDRefreshFailure",
+    "https://runbooks.prometheus-operator.dev/runbooks/prometheus/prometheussdrefreshfailure",
+    "404"
+   ],
+   [
+    "PrometheusScrapeBodySizeLimitHit",
+    "https://runbooks.prometheus-operator.dev/runbooks/prometheus/prometheusscrapebodysizelimithit",
+    "404"
+   ],
+   [
+    "PrometheusScrapeSampleLimitHit",
+    "https://runbooks.prometheus-operator.dev/runbooks/prometheus/prometheusscrapesamplelimithit",
+    "404"
+   ]
+  ],
+  "ok": 99,
+  "not checked": []
+ },
+ "Mimir": {
+  "repo": "grafana/mimir",
+  "commit": "d129ab149bea349b0178581b22ab5778d5982d29",
+  "files": [
+   "operations/mimir-mixin-compiled/alerts.yaml"
+  ],
+  "alerts": 105,
+  "without a link": [],
+  "bad": [
+   [
+    "MimirBadZoneAwarePodDisruptionBudgetConfiguration",
+    "https://github.com/grafana/rollout-operator/tree/main/docs/runbooks.md#mimirbadzoneawarepoddisruptionbudgetconfiguration",
+    "opens, section missing"
+   ],
+   [
+    "MimirBlockedQueryRuleExpired",
+    "https://grafana.com/docs/mimir/latest/manage/mimir-runbooks/#mimirblockedqueryruleexpired",
+    "opens, section missing"
+   ],
+   [
+    "MimirCacheSetMultiErrors",
+    "https://grafana.com/docs/mimir/latest/manage/mimir-runbooks/#mimircachesetmultierrors",
+    "opens, section missing"
+   ],
+   [
+    "MimirCompactorNotDiscoveringTenants",
+    "https://grafana.com/docs/mimir/latest/manage/mimir-runbooks/#mimircompactornotdiscoveringtenants",
+    "opens, section missing"
+   ],
+   [
+    "MimirHighNumberInflightZpdbRequests",
+    "https://github.com/grafana/rollout-operator/tree/main/docs/runbooks.md#mimirhighnumberinflightzpdbrequests",
+    "opens, section missing"
+   ],
+   [
+    "MimirInconsistentCompartmentEpochs",
+    "https://grafana.com/docs/mimir/latest/manage/mimir-runbooks/#mimirinconsistentcompartmentepochs",
+    "opens, section missing"
+   ],
+   [
+    "MimirIncorrectWebhookConfigurationFailurePolicy",
+    "https://github.com/grafana/rollout-operator/tree/main/docs/runbooks.md#mimirincorrectwebhookconfigurationfailurepolicy",
+    "opens, section missing"
+   ],
+   [
+    "MimirIngesterPartitionsNearDerivedTokensMax",
+    "https://grafana.com/docs/mimir/latest/manage/mimir-runbooks/#mimiringesterpartitionsnearderivedtokensmax",
+    "opens, section missing"
+   ],
+   [
+    "MimirKubernetesAPIClientApproachingRateLimit",
+    "https://github.com/grafana/rollout-operator/tree/main/docs/runbooks.md#mimirkubernetesapiclientapproachingratelimit",
+    "opens, section missing"
+   ],
+   [
+    "MimirKubernetesAPIClientRateLimited",
+    "https://github.com/grafana/rollout-operator/tree/main/docs/runbooks.md#mimirkubernetesapiclientratelimited",
+    "opens, section missing"
+   ],
+   [
+    "MimirLimitedQueryRuleExpired",
+    "https://grafana.com/docs/mimir/latest/manage/mimir-runbooks/#mimirlimitedqueryruleexpired",
+    "opens, section missing"
+   ]
+  ],
+  "ok": 94,
+  "not checked": []
+ },
+ "Loki": {
+  "repo": "grafana/loki",
+  "commit": "15cd7ac5ecb0f53bedd140025ed40c940311b497",
+  "files": [
+   "production/loki-mixin-compiled/alerts.yaml"
+  ],
+  "alerts": 5,
+  "without a link": [
+   "LokiCompactorHasNotSuccessfullyRunCompaction",
+   "LokiRequestErrors",
+   "LokiRequestLatency",
+   "LokiRequestPanics",
+   "LokiTooManyCompactorsRunning"
+  ],
+  "bad": [],
+  "ok": 0,
+  "not checked": []
+ },
+ "Tempo": {
+  "repo": "grafana/tempo",
+  "commit": "50f02aa9de1340951e026d203ec7dcbb9ded765e",
+  "files": [
+   "operations/tempo-mixin-compiled/alerts.yaml"
+  ],
+  "alerts": 32,
+  "without a link": [],
+  "bad": [],
+  "ok": 32,
+  "not checked": []
+ },
+ "Thanos": {
+  "repo": "thanos-io/thanos",
+  "commit": "2c2b49a5196d3e24c321acca47dd8d0826b8920c",
+  "files": [
+   "examples/alerts/alerts.yaml"
+  ],
+  "alerts": 48,
+  "without a link": [],
+  "bad": [
+   [
+    "ThanosBucketReplicateErrorRate",
+    "https://github.com/thanos-io/thanos/tree/main/mixin/runbook.md#alert-name-thanosbucketreplicateerrorrate",
+    "opens, section missing"
+   ],
+   [
+    "ThanosBucketReplicateRunLatency",
+    "https://github.com/thanos-io/thanos/tree/main/mixin/runbook.md#alert-name-thanosbucketreplicaterunlatency",
+    "opens, section missing"
+   ],
+   [
+    "ThanosCompactBucketHighOperationFailures",
+    "https://github.com/thanos-io/thanos/tree/main/mixin/runbook.md#alert-name-thanoscompactbuckethighoperationfailures",
+    "opens, section missing"
+   ],
+   [
+    "ThanosCompactHalted",
+    "https://github.com/thanos-io/thanos/tree/main/mixin/runbook.md#alert-name-thanoscompacthalted",
+    "opens, section missing"
+   ],
+   [
+    "ThanosCompactHasNotRun",
+    "https://github.com/thanos-io/thanos/tree/main/mixin/runbook.md#alert-name-thanoscompacthasnotrun",
+    "opens, section missing"
+   ],
+   [
+    "ThanosCompactHighCompactionFailures",
+    "https://github.com/thanos-io/thanos/tree/main/mixin/runbook.md#alert-name-thanoscompacthighcompactionfailures",
+    "opens, section missing"
+   ],
+   [
+    "ThanosCompactIsDown",
+    "https://github.com/thanos-io/thanos/tree/main/mixin/runbook.md#alert-name-thanoscompactisdown",
+    "opens, section missing"
+   ],
+   [
+    "ThanosCompactMultipleRunning",
+    "https://github.com/thanos-io/thanos/tree/main/mixin/runbook.md#alert-name-thanoscompactmultiplerunning",
+    "opens, section missing"
+   ],
+   [
+    "ThanosNoRuleEvaluations",
+    "https://github.com/thanos-io/thanos/tree/main/mixin/runbook.md#alert-name-thanosnoruleevaluations",
+    "opens, section missing"
+   ],
+   [
+    "ThanosQueryGrpcClientErrorRate",
+    "https://github.com/thanos-io/thanos/tree/main/mixin/runbook.md#alert-name-thanosquerygrpcclienterrorrate",
+    "opens, section missing"
+   ],
+   [
+    "ThanosQueryGrpcServerErrorRate",
+    "https://github.com/thanos-io/thanos/tree/main/mixin/runbook.md#alert-name-thanosquerygrpcservererrorrate",
+    "opens, section missing"
+   ],
+   [
+    "ThanosQueryHighDNSFailures",
+    "https://github.com/thanos-io/thanos/tree/main/mixin/runbook.md#alert-name-thanosqueryhighdnsfailures",
+    "opens, section missing"
+   ],
+   [
+    "ThanosQueryHttpRequestQueryErrorRateHigh",
+    "https://github.com/thanos-io/thanos/tree/main/mixin/runbook.md#alert-name-thanosqueryhttprequestqueryerrorratehigh",
+    "opens, section missing"
+   ],
+   [
+    "ThanosQueryHttpRequestQueryRangeErrorRateHigh",
+    "https://github.com/thanos-io/thanos/tree/main/mixin/runbook.md#alert-name-thanosqueryhttprequestqueryrangeerrorratehigh",
+    "opens, section missing"
+   ],
+   [
+    "ThanosQueryInstantLatencyHigh",
+    "https://github.com/thanos-io/thanos/tree/main/mixin/runbook.md#alert-name-thanosqueryinstantlatencyhigh",
+    "opens, section missing"
+   ],
+   [
+    "ThanosQueryIsDown",
+    "https://github.com/thanos-io/thanos/tree/main/mixin/runbook.md#alert-name-thanosqueryisdown",
+    "opens, section missing"
+   ],
+   [
+    "ThanosQueryOverload",
+    "https://github.com/thanos-io/thanos/tree/main/mixin/runbook.md#alert-name-thanosqueryoverload",
+    "opens, section missing"
+   ],
+   [
+    "ThanosQueryRangeLatencyHigh",
+    "https://github.com/thanos-io/thanos/tree/main/mixin/runbook.md#alert-name-thanosqueryrangelatencyhigh",
+    "opens, section missing"
+   ],
+   [
+    "ThanosReceiveConfigReloadFailure",
+    "https://github.com/thanos-io/thanos/tree/main/mixin/runbook.md#alert-name-thanosreceiveconfigreloadfailure",
+    "opens, section missing"
+   ],
+   [
+    "ThanosReceiveHighForwardRequestFailures",
+    "https://github.com/thanos-io/thanos/tree/main/mixin/runbook.md#alert-name-thanosreceivehighforwardrequestfailures",
+    "opens, section missing"
+   ],
+   [
+    "ThanosReceiveHighHashringFileRefreshFailures",
+    "https://github.com/thanos-io/thanos/tree/main/mixin/runbook.md#alert-name-thanosreceivehighhashringfilerefreshfailures",
+    "opens, section missing"
+   ],
+   [
+    "ThanosReceiveHighReplicationFailures",
+    "https://github.com/thanos-io/thanos/tree/main/mixin/runbook.md#alert-name-thanosreceivehighreplicationfailures",
+    "opens, section missing"
+   ],
+   [
+    "ThanosReceiveHttpRequestErrorRateHigh",
+    "https://github.com/thanos-io/thanos/tree/main/mixin/runbook.md#alert-name-thanosreceivehttprequesterrorratehigh",
+    "opens, section missing"
+   ],
+   [
+    "ThanosReceiveHttpRequestLatencyHigh",
+    "https://github.com/thanos-io/thanos/tree/main/mixin/runbook.md#alert-name-thanosreceivehttprequestlatencyhigh",
+    "opens, section missing"
+   ],
+   [
+    "ThanosReceiveIsDown",
+    "https://github.com/thanos-io/thanos/tree/main/mixin/runbook.md#alert-name-thanosreceiveisdown",
+    "opens, section missing"
+   ],
+   [
+    "ThanosReceiveLimitsConfigReloadFailure",
+    "https://github.com/thanos-io/thanos/tree/main/mixin/runbook.md#alert-name-thanosreceivelimitsconfigreloadfailure",
+    "opens, section missing"
+   ],
+   [
+    "ThanosReceiveLimitsHighMetaMonitoringQueriesFailureRate",
+    "https://github.com/thanos-io/thanos/tree/main/mixin/runbook.md#alert-name-thanosreceivelimitshighmetamonitoringqueriesfailurerate",
+    "opens, section missing"
+   ],
+   [
+    "ThanosReceiveNoUpload",
+    "https://github.com/thanos-io/thanos/tree/main/mixin/runbook.md#alert-name-thanosreceivenoupload",
+    "opens, section missing"
+   ],
+   [
+    "ThanosReceiveTenantLimitedByHeadSeries",
+    "https://github.com/thanos-io/thanos/tree/main/mixin/runbook.md#alert-name-thanosreceivetenantlimitedbyheadseries",
+    "opens, section missing"
+   ],
+   [
+    "ThanosRuleAlertmanagerHighDNSFailures",
+    "https://github.com/thanos-io/thanos/tree/main/mixin/runbook.md#alert-name-thanosrulealertmanagerhighdnsfailures",
+    "opens, section missing"
+   ],
+   [
+    "ThanosRuleConfigReloadFailure",
+    "https://github.com/thanos-io/thanos/tree/main/mixin/runbook.md#alert-name-thanosruleconfigreloadfailure",
+    "opens, section missing"
+   ],
+   [
+    "ThanosRuleGrpcErrorRate",
+    "https://github.com/thanos-io/thanos/tree/main/mixin/runbook.md#alert-name-thanosrulegrpcerrorrate",
+    "opens, section missing"
+   ],
+   [
+    "ThanosRuleHighRuleEvaluationFailures",
+    "https://github.com/thanos-io/thanos/tree/main/mixin/runbook.md#alert-name-thanosrulehighruleevaluationfailures",
+    "opens, section missing"
+   ],
+   [
+    "ThanosRuleHighRuleEvaluationWarnings",
+    "https://github.com/thanos-io/thanos/tree/main/mixin/runbook.md#alert-name-thanosrulehighruleevaluationwarnings",
+    "opens, section missing"
+   ],
+   [
+    "ThanosRuleIsDown",
+    "https://github.com/thanos-io/thanos/tree/main/mixin/runbook.md#alert-name-thanosruleisdown",
+    "opens, section missing"
+   ],
+   [
+    "ThanosRuleNoEvaluationFor10Intervals",
+    "https://github.com/thanos-io/thanos/tree/main/mixin/runbook.md#alert-name-thanosrulenoevaluationfor10intervals",
+    "opens, section missing"
+   ],
+   [
+    "ThanosRuleQueryHighDNSFailures",
+    "https://github.com/thanos-io/thanos/tree/main/mixin/runbook.md#alert-name-thanosrulequeryhighdnsfailures",
+    "opens, section missing"
+   ],
+   [
+    "ThanosRuleQueueIsDroppingAlerts",
+    "https://github.com/thanos-io/thanos/tree/main/mixin/runbook.md#alert-name-thanosrulequeueisdroppingalerts",
+    "opens, section missing"
+   ],
+   [
+    "ThanosRuleRuleEvaluationLatencyHigh",
+    "https://github.com/thanos-io/thanos/tree/main/mixin/runbook.md#alert-name-thanosruleruleevaluationlatencyhigh",
+    "opens, section missing"
+   ],
+   [
+    "ThanosRuleSenderIsFailingAlerts",
+    "https://github.com/thanos-io/thanos/tree/main/mixin/runbook.md#alert-name-thanosrulesenderisfailingalerts",
+    "opens, section missing"
+   ],
+   [
+    "ThanosSidecarBucketOperationsFailed",
+    "https://github.com/thanos-io/thanos/tree/main/mixin/runbook.md#alert-name-thanossidecarbucketoperationsfailed",
+    "opens, section missing"
+   ],
+   [
+    "ThanosSidecarIsDown",
+    "https://github.com/thanos-io/thanos/tree/main/mixin/runbook.md#alert-name-thanossidecarisdown",
+    "opens, section missing"
+   ],
+   [
+    "ThanosSidecarNoConnectionToStartedPrometheus",
+    "https://github.com/thanos-io/thanos/tree/main/mixin/runbook.md#alert-name-thanossidecarnoconnectiontostartedprometheus",
+    "opens, section missing"
+   ],
+   [
+    "ThanosStoreBucketHighOperationFailures",
+    "https://github.com/thanos-io/thanos/tree/main/mixin/runbook.md#alert-name-thanosstorebuckethighoperationfailures",
+    "opens, section missing"
+   ],
+   [
+    "ThanosStoreGrpcErrorRate",
+    "https://github.com/thanos-io/thanos/tree/main/mixin/runbook.md#alert-name-thanosstoregrpcerrorrate",
+    "opens, section missing"
+   ],
+   [
+    "ThanosStoreIsDown",
+    "https://github.com/thanos-io/thanos/tree/main/mixin/runbook.md#alert-name-thanosstoreisdown",
+    "opens, section missing"
+   ],
+   [
+    "ThanosStoreObjstoreOperationLatencyHigh",
+    "https://github.com/thanos-io/thanos/tree/main/mixin/runbook.md#alert-name-thanosstoreobjstoreoperationlatencyhigh",
+    "opens, section missing"
+   ],
+   [
+    "ThanosStoreSeriesGateLatencyHigh",
+    "https://github.com/thanos-io/thanos/tree/main/mixin/runbook.md#alert-name-thanosstoreseriesgatelatencyhigh",
+    "opens, section missing"
+   ]
+  ],
+  "ok": 0,
+  "not checked": []
+ },
+ "OpenShift monitoring": {
+  "repo": "openshift/cluster-monitoring-operator",
+  "commit": "6471cbc3b19a2544940628dd31a21eb7c75ba7af",
+  "files": [
+   "assets/admission-webhook/prometheus-rule-validating-webhook.yaml",
+   "assets/alertmanager/prometheus-rule.yaml",
+   "assets/cluster-monitoring-operator/prometheus-rule.yaml",
+   "assets/control-plane/prometheus-rule.yaml",
+   "assets/kube-state-metrics/prometheus-rule.yaml",
+   "assets/metrics-server/prometheus-rule.yaml",
+   "assets/node-exporter/prometheus-rule.yaml",
+   "assets/prometheus-k8s/prometheus-rule-thanos-sidecar.yaml",
+   "assets/prometheus-k8s/prometheus-rule.yaml",
+   "assets/prometheus-operator/prometheus-rule.yaml",
+   "assets/telemeter-client/prometheus-rule.yaml",
+   "assets/thanos-querier/prometheus-rule.yaml",
+   "assets/thanos-ruler/thanos-ruler-prometheus-rule.yaml"
+  ],
+  "alerts": 119,
+  "without a link": [
+   "AlertmanagerClusterDown",
+   "AlertmanagerConfigInconsistent",
+   "AlertmanagerMembersInconsistent",
+   "AlertmanagerReceiversNotConfigured",
+   "ClusterMonitoringOperatorReconciliationErrors",
+   "KubeCPUOvercommit",
+   "KubeClientErrors",
+   "KubeContainerWaiting",
+   "KubeDaemonSetMisScheduled",
+   "KubeDaemonSetNotScheduled",
+   "KubeDaemonSetRolloutStuck",
+   "KubeDeploymentGenerationMismatch",
+   "KubeDeploymentRolloutStuck",
+   "KubeHpaMaxedOut",
+   "KubeHpaReplicasMismatch",
+   "KubeJobNotCompleted",
+   "KubeMemoryOvercommit",
+   "KubeNodeEviction",
+   "KubeNodePressure",
+   "KubeNodeReadinessFlapping",
+   "KubeNodeUnreachable",
+   "KubePdbNotEnoughHealthyPods",
+   "KubePodCrashLooping",
+   "KubePodNotScheduled",
+   "KubeQuotaAlmostFull",
+   "KubeQuotaExceeded",
+   "KubeQuotaFullyUsed",
+   "KubeStateMetricsListErrors",
+   "KubeStateMetricsWatchErrors",
+   "KubeStatefulSetGenerationMismatch",
+   "KubeStatefulSetReplicasMismatch",
+   "KubeStatefulSetUpdateNotRolledOut",
+   "KubeletClientCertificateRenewalErrors",
+   "KubeletInstanceUnreachable",
+   "KubeletPlegDurationHigh",
+   "KubeletPodStartUpLatencyHigh",
+   "KubeletServerCertificateRenewalErrors",
+   "KubeletTooManyPods",
+   "NodeBondingDegraded",
+   "NodeClockSkewDetected",
+   "NodeHighNumberConntrackEntriesUsed",
+   "NodeMemoryMajorPagesFaults",
+   "NodeNetworkInterfaceFlapping",
+   "NodeNetworkReceiveErrs",
+   "NodeNetworkTransmitErrs",
+   "NodeRAIDDiskFailure",
+   "NodeSystemSaturation",
+   "NodeSystemdServiceFailed",
+   "NodeTextFileCollectorScrapeError",
+   "PrometheusBadConfig",
+   "PrometheusErrorSendingAlertsToSomeAlertmanagers",
+   "PrometheusHighQueryLoad",
+   "PrometheusLabelLimitHit",
+   "PrometheusMissingRuleEvaluations",
+   "PrometheusNotConnectedToAlertmanagers",
+   "PrometheusNotIngestingSamples",
+   "PrometheusNotificationQueueRunningFull",
+   "PrometheusOperatorListErrors",
+   "PrometheusOperatorNodeLookupErrors",
+   "PrometheusOperatorNotReady",
+   "PrometheusOperatorReconcileErrors",
+   "PrometheusOperatorStatusUpdateErrors",
+   "PrometheusOperatorSyncFailed",
+   "PrometheusOperatorWatchErrors",
+   "PrometheusOutOfOrderTimestamps",
+   "PrometheusRemoteWriteBehind",
+   "PrometheusRemoteWriteDesiredShards",
+   "PrometheusSDRefreshFailure",
+   "PrometheusScrapeSampleLimitHit",
+   "PrometheusTSDBCompactionsFailing",
+   "PrometheusTSDBReloadsFailing",
+   "PrometheusTargetLimitHit",
+   "ThanosNoRuleEvaluations",
+   "ThanosQueryGrpcClientErrorRate",
+   "ThanosQueryGrpcServerErrorRate",
+   "ThanosQueryHighDNSFailures",
+   "ThanosQueryHttpRequestQueryErrorRateHigh",
+   "ThanosQueryHttpRequestQueryRangeErrorRateHigh",
+   "ThanosQueryOverload",
+   "ThanosRuleAlertmanagerHighDNSFailures",
+   "ThanosRuleConfigReloadFailure",
+   "ThanosRuleGrpcErrorRate",
+   "ThanosRuleHighRuleEvaluationFailures",
+   "ThanosRuleHighRuleEvaluationWarnings",
+   "ThanosRuleNoEvaluationFor10Intervals",
+   "ThanosRuleQueryHighDNSFailures",
+   "ThanosRuleSenderIsFailingAlerts",
+   "ThanosSidecarBucketOperationsFailed",
+   "ThanosSidecarNoConnectionToStartedPrometheus",
+   "Watchdog"
+  ],
+  "bad": [],
+  "ok": 29,
+  "not checked": []
+ },
+ "Rook": {
+  "repo": "rook/rook",
+  "commit": "0625b6429ccc5efe05985582f8c1a210c67cfe71",
+  "files": [
+   "deploy/charts/rook-ceph-cluster/prometheus/externalrules.yaml",
+   "deploy/charts/rook-ceph-cluster/prometheus/localrules.yaml"
+  ],
+  "alerts": 92,
+  "without a link": [
+   "CephCertificateError",
+   "CephCertificateWarning",
+   "CephDaemonCrash",
+   "CephDaemonSlowOps",
+   "CephDeviceFailurePredicted",
+   "CephDeviceFailurePredictionTooHigh",
+   "CephDeviceFailureRelocationIncomplete",
+   "CephFilesystemDamaged",
+   "CephFilesystemDegraded",
+   "CephFilesystemFailureNoStandby",
+   "CephFilesystemInsufficientStandby",
+   "CephFilesystemMDSRanksLow",
+   "CephFilesystemOffline",
+   "CephFilesystemReadOnly",
+   "CephHealthError",
+   "CephHealthWarning",
+   "CephMgrModuleCrash",
+   "CephMgrPrometheusModuleInactive",
+   "CephMonClockSkew",
+   "CephMonDiskspaceCritical",
+   "CephMonDiskspaceLow",
+   "CephMonDown",
+   "CephMonDownQuorumAtRisk",
+   "CephNodeDiskspaceWarning",
+   "CephNodeInconsistentMTU",
+   "CephNodeNetworkBondDegraded",
+   "CephNodeNetworkPacketDrops",
+   "CephNodeNetworkPacketErrors",
+   "CephNodeRootFilesystemFull",
+   "CephOSDBackfillFull",
+   "CephOSDDown",
+   "CephOSDDownHigh",
+   "CephOSDFlapping",
+   "CephOSDFull",
+   "CephOSDHostDown",
+   "CephOSDInternalDiskSizeMismatch",
+   "CephOSDNearFull",
+   "CephOSDReadErrors",
+   "CephOSDTimeoutsClusterNetwork",
+   "CephOSDTimeoutsPublicNetwork",
+   "CephOSDTooManyRepairs",
+   "CephObjectMissing",
+   "CephPGBackfillAtRisk",
+   "CephPGImbalance",
+   "CephPGNotDeepScrubbed",
+   "CephPGNotScrubbed",
+   "CephPGRecoveryAtRisk",
+   "CephPGUnavailableBlockingIO",
+   "CephPGsDamaged",
+   "CephPGsHighPerOSD",
+   "CephPGsInactive",
+   "CephPGsUnclean",
+   "CephPoolBackfillFull",
+   "CephPoolFull",
+   "CephPoolGrowthWarning",
+   "CephPoolNearFull",
+   "CephRBDMirrorImageTransferBandwidthHigh",
+   "CephRBDMirrorImagesNotInSync",
+   "CephRBDMirrorImagesNotInSyncVeryHigh",
+   "CephRBDMirrorImagesPerDaemonHigh",
+   "CephSlowOps",
+   "HardwareFanError",
+   "HardwareMemoryError",
+   "HardwareNetworkError",
+   "HardwarePowerError",
+   "HardwareProcessorError",
+   "HardwareStorageError",
+   "NVMeoFGatewayOpenSecurity",
+   "NVMeoFHighClientCount",
+   "NVMeoFHighGatewayCPU",
+   "NVMeoFHighHostCPU",
+   "NVMeoFHighReadLatency",
+   "NVMeoFHighWriteLatency",
+   "NVMeoFHostKeepAliveTimeout",
+   "NVMeoFInterfaceDown",
+   "NVMeoFInterfaceDuplex",
+   "NVMeoFMaxGatewayGroupSize",
+   "NVMeoFMaxGatewayGroups",
+   "NVMeoFMissingListener",
+   "NVMeoFMultipleNamespacesOfRBDImage",
+   "NVMeoFSingleGateway",
+   "NVMeoFSubsystemNamespaceLimit",
+   "NVMeoFTooManyGateways",
+   "NVMeoFTooManyNamespaces",
+   "NVMeoFTooManySubsystems",
+   "NVMeoFVersionMismatch",
+   "NVMeoFZeroListenerSubsystem",
+   "OSDKeyRotationJobFailed",
+   "PersistentVolumeUsageCritical",
+   "PersistentVolumeUsageNearFull",
+   "PrometheusJobExporterMissing",
+   "PrometheusJobMissing"
+  ],
+  "bad": [],
+  "ok": 0,
+  "not checked": []
+ }
+}

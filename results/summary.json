@@ -1,0 +1,473 @@
+{
+ "files": 32860,
+ "repos": 6105,
+ "alerts with a link, once per repository": 201375,
+ "kind of link": {
+  "check": 109852,
+  "template": 71774,
+  "not a url": 9067,
+  "placeholder": 7094,
+  "private": 2966,
+  "empty": 622
+ },
+ "checked": 26443,
+ "missing pages": 6,
+ "urls": {
+  "opens": 13347,
+  "dead": 9477,
+  "cannot tell": 2701,
+  "section missing": 918
+ },
+ "urls in detail": {
+  "opens": 13305,
+  "no such host": 7039,
+  "404": 2294,
+  "repository not visible": 1447,
+  "opens, section missing": 918,
+  "certificate": 674,
+  "login page": 180,
+  "redirected to home page": 144,
+  "403": 126,
+  "timeout": 119,
+  "401": 44,
+  "opens (section not checkable)": 42,
+  "connection failed": 42,
+  "525": 35,
+  "202": 21,
+  "503": 5,
+  "522": 5,
+  "530": 3
+ },
+ "alerts": {
+  "opens": 80190,
+  "dead": 17209,
+  "section missing": 7928,
+  "cannot tell": 4453
+ },
+ "alerts pointing into their own repository": {
+  "opens": 14264,
+  "dead": 947,
+  "section missing": 515
+ },
+ "repos checked": 4124,
+ "repos with a dead link": 1437,
+ "repos with a dead link or missing section": 1952,
+ "repos where every link is dead": 806,
+ "used by 5+ repositories": {
+  "urls": 782,
+  "result": {
+   "opens": 512,
+   "section missing": 149,
+   "dead": 80,
+   "cannot tell": 41
+  },
+  "not opening": [
+   [
+    358,
+    "https://runbooks.prometheus-operator.dev/runbooks/kubernetes/kubejobnotcompleted",
+    "404"
+   ],
+   [
+    347,
+    "https://runbooks.prometheus-operator.dev/runbooks/kubernetes/kubepersistentvolumeinodesfillingup",
+    "404"
+   ],
+   [
+    335,
+    "https://runbooks.prometheus-operator.dev/runbooks/prometheus/prometheusscrapesamplelimithit",
+    "404"
+   ],
+   [
+    334,
+    "https://runbooks.prometheus-operator.dev/runbooks/prometheus/prometheusscrapebodysizelimithit",
+    "404"
+   ],
+   [
+    309,
+    "https://runbooks.prometheus-operator.dev/runbooks/prometheus/prometheushighqueryload",
+    "404"
+   ],
+   [
+    297,
+    "https://github.com/kubernetes-monitoring/kubernetes-mixin/tree/master/runbook.md#alert-name-kubejobcompletion",
+    "opens, section missing"
+   ],
+   [
+    275,
+    "https://runbooks.prometheus-operator.dev/runbooks/kubernetes/kubedeploymentrolloutstuck",
+    "404"
+   ],
+   [
+    234,
+    "https://github.com/kubernetes-monitoring/kubernetes-mixin/tree/master/runbook.md#alert-name-kubecronjobrunning",
+    "opens, section missing"
+   ],
+   [
+    233,
+    "https://runbooks.prometheus-operator.dev/runbooks/prometheus/prometheussdrefreshfailure",
+    "404"
+   ],
+   [
+    230,
+    "https://github.com/kubernetes-monitoring/kubernetes-mixin/tree/master/runbook.md#alert-name-kubeapierrorshigh",
+    "opens, section missing"
+   ],
+   [
+    229,
+    "https://runbooks.prometheus-operator.dev/runbooks/node/nodesystemsaturation",
+    "404"
+   ],
+   [
+    228,
+    "https://github.com/kubernetes-monitoring/kubernetes-mixin/tree/master/runbook.md#alert-name-kubeapilatencyhigh",
+    "opens, section missing"
+   ],
+   [
+    227,
+    "https://runbooks.prometheus-operator.dev/runbooks/node/nodediskiosaturation",
+    "404"
+   ],
+   [
+    226,
+    "https://runbooks.prometheus-operator.dev/runbooks/node/nodememoryhighutilization",
+    "404"
+   ],
+   [
+    225,
+    "https://runbooks.prometheus-operator.dev/runbooks/node/nodesystemdservicefailed",
+    "404"
+   ],
+   [
+    225,
+    "https://runbooks.prometheus-operator.dev/runbooks/grafana/grafanarequestsfailing",
+    "404"
+   ],
+   [
+    222,
+    "https://runbooks.prometheus-operator.dev/runbooks/node/nodememorymajorpagesfaults",
+    "404"
+   ],
+   [
+    219,
+    "https://runbooks.prometheus-operator.dev/runbooks/node/nodecpuhighusage",
+    "404"
+   ],
+   [
+    210,
+    "https://github.com/kubernetes-monitoring/kubernetes-mixin/tree/master/runbook.md#alert-name-kubepersistentvolumeusagecritical",
+    "opens, section missing"
+   ],
+   [
+    208,
+    "https://github.com/kubernetes-monitoring/kubernetes-mixin/tree/master/runbook.md#alert-name-kubememovercommit",
+    "opens, section missing"
+   ],
+   [
+    207,
+    "https://github.com/kubernetes-monitoring/kubernetes-mixin/tree/master/runbook.md#alert-name-kubepersistentvolumefullinfourdays",
+    "opens, section missing"
+   ],
+   [
+    196,
+    "https://runbooks.prometheus-operator.dev/runbooks/node/nodebondingdegraded",
+    "404"
+   ],
+   [
+    182,
+    "https://runbooks.prometheus-operator.dev/runbooks/prometheus-operator/prometheusoperatorstatusupdateerrors",
+    "404"
+   ],
+   [
+    168,
+    "https://github.com/kubernetes-monitoring/kubernetes-mixin/tree/master/runbook.md#alert-name-nodefilesystemspacefillingup",
+    "opens, section missing"
+   ],
+   [
+    168,
+    "https://github.com/kubernetes-monitoring/kubernetes-mixin/tree/master/runbook.md#alert-name-nodefilesystemfilesfillingup",
+    "opens, section missing"
+   ],
+   [
+    168,
+    "https://github.com/kubernetes-monitoring/kubernetes-mixin/tree/master/runbook.md#alert-name-nodefilesystemalmostoutofspace",
+    "opens, section missing"
+   ],
+   [
+    168,
+    "https://github.com/kubernetes-monitoring/kubernetes-mixin/tree/master/runbook.md#alert-name-nodefilesystemalmostoutoffiles",
+    "opens, section missing"
+   ],
+   [
+    166,
+    "https://github.com/kubernetes-monitoring/kubernetes-mixin/tree/master/runbook.md#alert-name-nodenetworktransmiterrs",
+    "opens, section missing"
+   ],
+   [
+    166,
+    "https://github.com/kubernetes-monitoring/kubernetes-mixin/tree/master/runbook.md#alert-name-nodenetworkreceiveerrs",
+    "opens, section missing"
+   ],
+   [
+    158,
+    "https://runbooks.prometheus-operator.dev/runbooks/prometheus/prometheuskuberneteslistwatchfailures",
+    "404"
+   ],
+   [
+    133,
+    "https://github.com/kubernetes-monitoring/kubernetes-mixin/tree/master/runbook.md#alert-name-alertmanagerdown",
+    "opens, section missing"
+   ],
+   [
+    132,
+    "https://github.com/kubernetes-monitoring/kubernetes-mixin/tree/master/runbook.md#alert-name-kubestatemetricsdown",
+    "opens, section missing"
+   ],
+   [
+    131,
+    "https://github.com/kubernetes-monitoring/kubernetes-mixin/tree/master/runbook.md#alert-name-prometheusdown",
+    "opens, section missing"
+   ],
+   [
+    130,
+    "https://github.com/kubernetes-monitoring/kubernetes-mixin/tree/master/runbook.md#alert-name-nodeexporterdown",
+    "opens, section missing"
+   ],
+   [
+    126,
+    "https://runbooks.prometheus-operator.dev/runbooks/kubernetes/kubenodepressure",
+    "404"
+   ],
+   [
+    125,
+    "https://github.com/kubernetes-monitoring/kubernetes-mixin/tree/master/runbook.md#alert-name-prometheusoperatordown",
+    "opens, section missing"
+   ],
+   [
+    123,
+    "https://runbooks.prometheus-operator.dev/runbooks/kubernetes/kubenodeeviction",
+    "404"
+   ],
+   [
+    121,
+    "https://github.com/kubernetes-monitoring/kubernetes-mixin/tree/master/runbook.md#alert-name-nodeclockskewdetected",
+    "opens, section missing"
+   ],
+   [
+    120,
+    "https://github.com/kubernetes-monitoring/kubernetes-mixin/tree/master/runbook.md#alert-name-nodehighnumberconntrackentriesused",
+    "opens, section missing"
+   ],
+   [
+    120,
+    "https://github.com/kubernetes-monitoring/kubernetes-mixin/tree/master/runbook.md#alert-name-kubestatemetricswatcherrors",
+    "opens, section missing"
+   ],
+   [
+    120,
+    "https://github.com/kubernetes-monitoring/kubernetes-mixin/tree/master/runbook.md#alert-name-kubestatemetricslisterrors",
+    "opens, section missing"
+   ],
+   [
+    120,
+    "https://github.com/kubernetes-monitoring/kubernetes-mixin/tree/master/runbook.md#alert-name-aggregatedapierrors",
+    "opens, section missing"
+   ],
+   [
+    117,
+    "https://github.com/kubernetes-monitoring/kubernetes-mixin/tree/master/runbook.md#alert-name-aggregatedapidown",
+    "opens, section missing"
+   ],
+   [
+    116,
+    "https://github.com/kubernetes-monitoring/kubernetes-mixin/tree/master/runbook.md#alert-name-nodeclocknotsynchronising",
+    "opens, section missing"
+   ],
+   [
+    111,
+    "https://runbooks.prometheus-operator.dev/runbooks/kubernetes/kubepdbnotenoughhealthypods",
+    "404"
+   ],
+   [
+    106,
+    "https://runbooks.prometheus-operator.dev/runbooks/node/nodesystemdservicecrashlooping",
+    "404"
+   ],
+   [
+    103,
+    "https://github.com/kubernetes-monitoring/kubernetes-mixin/tree/master/runbook.md#alert-name-nodetextfilecollectorscrapeerror",
+    "opens, section missing"
+   ],
+   [
+    94,
+    "https://github.com/kubernetes-monitoring/kubernetes-mixin/tree/master/runbook.md#alert-name-corednsdown",
+    "opens, section missing"
+   ],
+   [
+    48,
+    "https://github.com/kubernetes-monitoring/kubernetes-mixin/tree/master/runbook.md#alert-name-errorbudgetburn",
+    "opens, section missing"
+   ],
+   [
+    45,
+    "https://github.com/open-telemetry/opentelemetry-collector/blob/main/docs/monitoring.md#receive-failures",
+    "404"
+   ],
+   [
+    45,
+    "https://github.com/open-telemetry/opentelemetry-collector/blob/main/docs/monitoring.md#queue-length",
+    "404"
+   ],
+   [
+    45,
+    "https://github.com/open-telemetry/opentelemetry-collector/blob/main/docs/monitoring.md#data-loss",
+    "404"
+   ],
+   [
+    40,
+    "https://runbooks.prometheus-operator.dev/runbooks/kubernetes/kubeletinstanceunreachable",
+    "404"
+   ],
+   [
+    40,
+    "https://grafana.com/docs/mimir/latest/operators-guide/mimir-runbooks/#mimiringestertsdbcheckpointdeletionfailed",
+    "opens, section missing"
+   ],
+   [
+    40,
+    "https://grafana.com/docs/mimir/latest/operators-guide/mimir-runbooks/#mimiringestertsdbcheckpointcreationfailed",
+    "opens, section missing"
+   ],
+   [
+    40,
+    "https://grafana.com/docs/mimir/latest/operators-guide/mimir-runbooks/#mimiringesterhasnotshippedblockssincestart",
+    "opens, section missing"
+   ],
+   [
+    40,
+    "https://grafana.com/docs/mimir/latest/operators-guide/mimir-runbooks/#mimiringesterhasnotshippedblocks",
+    "opens, section missing"
+   ],
+   [
+    40,
+    "https://grafana.com/docs/mimir/latest/operators-guide/mimir-runbooks/#mimirdistributorreachinginflightpushrequestlimit",
+    "opens, section missing"
+   ],
+   [
+    40,
+    "https://grafana.com/docs/mimir/latest/operators-guide/mimir-runbooks/#mimircompactorhasnotsuccessfullyruncompaction",
+    "opens, section missing"
+   ],
+   [
+    40,
+    "https://grafana.com/docs/mimir/latest/operators-guide/mimir-runbooks/#mimircompactorhasnotsuccessfullycleanedupblocks",
+    "opens, section missing"
+   ],
+   [
+    40,
+    "https://grafana.com/docs/mimir/latest/operators-guide/mimir-runbooks/#mimiralertmanagerpartialstatemergefailing",
+    "opens, section missing"
+   ],
+   [
+    39,
+    "https://runbooks.prometheus-operator.dev/runbooks/kubernetes/kubeapiinstanceunreachable",
+    "404"
+   ],
+   [
+    36,
+    "https://grafana.com/docs/mimir/latest/operators-guide/mimir-runbooks/#mimirfrontendqueriesstuck",
+    "opens, section missing"
+   ],
+   [
+    36,
+    "https://grafana.com/docs/mimir/latest/operators-guide/mimir-runbooks/#etcdallocatingtoomuchmemory",
+    "opens, section missing"
+   ],
+   [
+    35,
+    "https://github.com/open-telemetry/opentelemetry-collector/blob/main/docs/monitoring.md#data-egress",
+    "404"
+   ],
+   [
+    34,
+    "https://grafana.com/docs/mimir/latest/operators-guide/mimir-runbooks/#mimircompactorskippedunhealthyblocks",
+    "opens, section missing"
+   ],
+   [
+    32,
+    "https://github.com/thanos-io/thanos/tree/main/mixin/runbook.md#alert-name-thanosstoregrpcerrorrate",
+    "opens, section missing"
+   ],
+   [
+    32,
+    "https://github.com/thanos-io/thanos/tree/main/mixin/runbook.md#alert-name-thanosrulesenderisfailingalerts",
+    "opens, section missing"
+   ],
+   [
+    32,
+    "https://github.com/thanos-io/thanos/tree/main/mixin/runbook.md#alert-name-thanosruleruleevaluationlatencyhigh",
+    "opens, section missing"
+   ],
+   [
+    32,
+    "https://github.com/thanos-io/thanos/tree/main/mixin/runbook.md#alert-name-thanosrulequeueisdroppingalerts",
+    "opens, section missing"
+   ],
+   [
+    32,
+    "https://github.com/thanos-io/thanos/tree/main/mixin/runbook.md#alert-name-thanosrulequeryhighdnsfailures",
+    "opens, section missing"
+   ],
+   [
+    32,
+    "https://github.com/thanos-io/thanos/tree/main/mixin/runbook.md#alert-name-thanosrulenoevaluationfor10intervals",
+    "opens, section missing"
+   ],
+   [
+    32,
+    "https://github.com/thanos-io/thanos/tree/main/mixin/runbook.md#alert-name-thanosrulehighruleevaluationwarnings",
+    "opens, section missing"
+   ],
+   [
+    32,
+    "https://github.com/thanos-io/thanos/tree/main/mixin/runbook.md#alert-name-thanosrulehighruleevaluationfailures",
+    "opens, section missing"
+   ],
+   [
+    32,
+    "https://github.com/thanos-io/thanos/tree/main/mixin/runbook.md#alert-name-thanosrulegrpcerrorrate",
+    "opens, section missing"
+   ],
+   [
+    32,
+    "https://github.com/thanos-io/thanos/tree/main/mixin/runbook.md#alert-name-thanosruleconfigreloadfailure",
+    "opens, section missing"
+   ],
+   [
+    32,
+    "https://github.com/thanos-io/thanos/tree/main/mixin/runbook.md#alert-name-thanosrulealertmanagerhighdnsfailures",
+    "opens, section missing"
+   ],
+   [
+    32,
+    "https://github.com/thanos-io/thanos/tree/main/mixin/runbook.md#alert-name-thanosqueryhttprequestqueryrangeerrorratehigh",
+    "opens, section missing"
+   ],
+   [
+    32,
+    "https://github.com/thanos-io/thanos/tree/main/mixin/runbook.md#alert-name-thanosnoruleevaluations",
+    "opens, section missing"
+   ],
+   [
+    31,
+    "https://runbooks.prometheus-operator.dev/runbooks/kubernetes/kubeschedulerinstanceunreachable",
+    "404"
+   ]
+  ]
+ },
+ "own repository": {
+  "repos": 1038,
+  "with a missing file or section": 191,
+  "with a missing file": 116
+ },
+ "repositories with one of the kube-prometheus links that are 404": 465
+}
